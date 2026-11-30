@@ -1,13 +1,13 @@
-# Olá, sou Gabriel Lima 👋
+# Hi, my name is Gabriel Lima
 
-Estou em busca de uma oportunidade como **Desenvolvedor Junior**. Estudo desenvolvimento de software e cibersegurança e gosto de transformar o que aprendo em projetos práticos.
+I am looking for an opportunity as a **Junior Developer**. I study software development and cybersecurity, and I enjoy turning what I learn into practical projects.
 
-## Áreas de interesse
+## Areas of interest
 
-- **Desenvolvimento:** fundamentos de engenharia de software.
-- **Security:** SQL, Python e CyberSegurança.
-- **Segurança:** Linux, redes e fundamentos de cibersegurança.
+- **Development:** software engineering fundamentals.
+- **Security:** SQL, Python, and cybersecurity.
+- **Security:** Linux, networking, and cybersecurity fundamentals.
 
-## Contato
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/gabriel-lima-428428371/)
