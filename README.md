@@ -1,4 +1,4 @@
-Robótica · IA · Cybersecurity · Programação
+##Robótica · ##IA · ##Cybersecurity · ##Programação
 
 Estudante que mexe com robótica, IA, cybersecurity e programação, com foco em construir coisas que unem hardware e software.
 
@@ -6,7 +6,7 @@ Me atrai a parte do projeto que faz a ideia realmente funcionar: a eletrônica, 
 
 Destaque: construí, em equipe, o M.I. (MICAEL), um robô animatrônico com IA apresentado na escola. Minha parte foi o mecanismo dos olhos, que seguiam as pessoas e ajudavam o robô a interagir com elas.
 
-*Projetos*:
+#Projetos:
 
 M.I. (MICAEL) · Robô animatrônico
 
@@ -21,7 +21,7 @@ Documentação do mecanismo dos olhos
 Como o ESP32 controla os servos e como o rastreamento do rosto vira movimento dos olhos. [PREENCHER quando escrever]
 
 
-*Estudos*:
+#Estudos:
 
 - Robótica e controle de servo-motores
 
@@ -31,7 +31,7 @@ Como o ESP32 controla os servos e como o rastreamento do rosto vira movimento do
 
 - Física aplicada (mecânica) e matemática para engenharia
 
-*Foco atual*:
+#Foco atual:
 
 - Cybersecurity
 
@@ -40,7 +40,7 @@ Como o ESP32 controla os servos e como o rastreamento do rosto vira movimento do
 - Programming
 
 
-*Certificações*:
+#Certificações:
 
 - Certificação	Instituição
 Introduction to Cybersecurity (curso para iniciantes)	Cisco Networking Academy
