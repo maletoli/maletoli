@@ -11,7 +11,7 @@ Student building things where hardware and software meet. I'm drawn to the part 
 ## Projects
 
 | Project | Description |
-|---|---|
+|---|---|---|
 | **M.I. (MICAEL)** | Animatronic robot with an AI assistant. It followed people with its eyes and interacted with them, remembering faces and names. |
 | **Printy** | Screenshot tool: two clicks to capture the screen, saved straight to the folder you choose. |
 |
