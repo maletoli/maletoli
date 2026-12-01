@@ -1,3 +1,4 @@
+<img src="banner ofc.png" alt="Gabriel Lima - Robotics, AI, Cybersecurity and Programming" width="100%">
 
 ### Robotics · AI · Cybersecurity · Programming
 
