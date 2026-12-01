@@ -1,34 +1,43 @@
-<img src="banner.png" alt="Gabriel Lima - Robótica, IA, Cybersecurity e Programação" width="100%">
 
-# Robótica · IA · Cybersecurity · Programação
+### Robotics · AI · Cybersecurity · Programming
 
-Estudante que mexe com robótica, IA, cybersecurity e programação, com foco em construir coisas que unem hardware e software.
+Student building things where hardware and software meet. I'm drawn to the part of a project that makes an idea actually work: the electronics, the control logic and the integration between the pieces.
 
-Me atrai a parte do projeto que faz a ideia realmente funcionar: a eletrônica, a lógica de controle e a integração entre as peças. Quase tudo que sei começou com uma vontade de entender construindo.
+**Highlight:** I built **M.I. (MICAEL)** with a team of five, an AI-powered animatronic robot presented at school. My part was the eye mechanism, which tracked people and helped the robot interact with them.
 
-**Destaque:** construí, em equipe, o M.I. (MICAEL), um robô animatrônico com IA apresentado na escola. Minha parte foi o mecanismo dos olhos, que seguiam as pessoas e ajudavam o robô a interagir com elas.
+---
 
-## Projetos
-### M.I. (MICAEL) · Robô animatrônico
-Robô animatrônico com assistente de IA, feito por uma equipe de cinco pessoas e apresentado na escola. Seguia as pessoas com os olhos e interagia com elas, lembrando rostos e nomes.
+## Projects
 
-### Printy . Software de captura
-Printy é um software que facilita simples de capturar um screenshot no computador, esse software faz voce com apenas 2 cliques, ja fazer sua captura, após isso é só ir no local que voce escolheu deixar salvo, e a sua captura vai estar lá.
+| Project | Description |
+|---|---|
+| **M.I. (MICAEL)** | Animatronic robot with an AI assistant. It followed people with its eyes and interacted with them, remembering faces and names. |
+| **Printy** | Screenshot tool: two clicks to capture the screen, saved straight to the folder you choose. |
 
-## Estudos
+---
 
-- Robótica e controle de servo-motores
-- Visão computacional com OpenCV
-- Integração de IA com hardware
-- Física aplicada (mecânica) e matemática para engenharia
+## Tools
 
-## Foco atual
+| Area | Stack |
+|---|---|
+| **Language** | ![Python](https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=white) |
+| **Robotics** | ![ESP32](https://img.shields.io/badge/ESP32-1a1a1a?style=flat-square&logo=espressif&logoColor=white) ![Servo motors](https://img.shields.io/badge/Servo_motors-1a1a1a?style=flat-square) ![3D printing](https://img.shields.io/badge/3D_printing-1a1a1a?style=flat-square) |
+| **Vision & AI** | ![OpenCV](https://img.shields.io/badge/OpenCV-1a1a1a?style=flat-square&logo=opencv&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-1a1a1a?style=flat-square) |
+| **Security** | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-1a1a1a?style=flat-square&logo=kalilinux&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-1a1a1a?style=flat-square&logo=virtualbox&logoColor=white) |
+| **Dev tools** | ![Git](https://img.shields.io/badge/Git-1a1a1a?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-1a1a1a?style=flat-square&logo=github&logoColor=white) |
 
-- Cybersecurity
-- Machine Learning
-- Programming
+---
 
-## Certificações
+## Focus
 
-- **Introduction to Cybersecurity** (curso para iniciantes) · Cisco Networking Academy
-- **CS50: Introduction to Computer Science** · Harvard University
+**Studying:** servo control, computer vision, AI + hardware, applied physics and math.
+**Now:** Cybersecurity · Machine Learning · Programming
+
+---
+
+## Certifications
+
+| Certification | Issuer |
+|---|---|
+| **Introduction to Cybersecurity** | Cisco Networking Academy |
+| **CS50: Introduction to Computer Science** | Harvard University |
