@@ -14,6 +14,8 @@ Student building things where hardware and software meet. I'm drawn to the part 
 |---|---|
 | **M.I. (MICAEL)** | Animatronic robot with an AI assistant. It followed people with its eyes and interacted with them, remembering faces and names. |
 | **Printy** | Screenshot tool: two clicks to capture the screen, saved straight to the folder you choose. |
+|
+| **Space Health Software** | Space health software for NASA Space Apps 2026: calculates astronauts' solar radiation exposure through their spacesuits, with Bluetooth integration. |
 
 ---
 
