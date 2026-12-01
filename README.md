@@ -10,8 +10,8 @@ Me atrai a parte do projeto que faz a ideia realmente funcionar: a eletrônica, 
 ### M.I. (MICAEL) · Robô animatrônico
 Robô animatrônico com assistente de IA, feito por uma equipe de cinco pessoas e apresentado na escola. Seguia as pessoas com os olhos e interagia com elas, lembrando rostos e nomes.
 
-### Mecanismo de olhos · 6 servos
-Minha parte no M.I.: mecanismo ocular com 6 servos MG90S e estrutura impressa em 3D, dimensionada para a Bambu Lab A1 Mini. Na apresentação, os olhos seguiram as pessoas de verdade.
+### Printy . Software de captura
+Printy é um software que facilita simples de capturar um screenshot no computador, esse software faz voce com apenas 2 cliques, ja fazer sua captura, após isso é só ir no local que voce escolheu deixar salvo, e a sua captura vai estar lá.
 
 ## Estudos
 
