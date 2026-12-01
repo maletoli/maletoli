@@ -13,9 +13,6 @@ Robô animatrônico com assistente de IA, feito por uma equipe de cinco pessoas 
 ### Mecanismo de olhos · 6 servos
 Minha parte no M.I.: mecanismo ocular com 6 servos MG90S e estrutura impressa em 3D, dimensionada para a Bambu Lab A1 Mini. Na apresentação, os olhos seguiram as pessoas de verdade.
 
-### Documentação do mecanismo dos olhos
-Como o ESP32 controla os servos e como o rastreamento do rosto vira movimento dos olhos. [PREENCHER quando escrever]
-
 ## Estudos
 
 - Robótica e controle de servo-motores
