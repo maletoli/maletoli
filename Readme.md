@@ -30,12 +30,6 @@ Student building things where hardware and software meet. I'm drawn to the part 
 
 ---
 
-## Focus
-
-**Studying:** servo control, computer vision, AI + hardware, applied physics and math.
-**Now:** Cybersecurity · Machine Learning · Programming
-
----
 
 ## Certifications
 
