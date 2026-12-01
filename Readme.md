@@ -1,4 +1,6 @@
- # Robótica · IA · Cybersecurity · Programação
+<img src="banner.png" alt="Gabriel Lima - Robótica, IA, Cybersecurity e Programação" width="100%">
+
+# Robótica · IA · Cybersecurity · Programação
 
 Estudante que mexe com robótica, IA, cybersecurity e programação, com foco em construir coisas que unem hardware e software.
 
